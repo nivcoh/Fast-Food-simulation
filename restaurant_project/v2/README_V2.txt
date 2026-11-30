@@ -178,9 +178,8 @@ Remaining research could test service-proxy multipliers,
 payment-tail sensitivity and initial congestion.
 The uncertainty in those assumptions should be visible in the final report.
 
-REPRODUCIBILITY AND COURSE DISCLOSURE
+REPRODUCIBILITY
 Workspace scripts/extract_fdot_variability.py reproduces the extraction/fits.
 Workspace scripts/build_restaurant_v2.ps1 builds and runs each native variant.
 Existing .doe output names are protected from accidental overwriting.
-Record ChatGPT/Codex assistance with transcription, fitting, model construction,
-automation scripting and verification in the course's required AI disclosure.
+
