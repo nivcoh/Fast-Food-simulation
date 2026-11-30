@@ -1,0 +1,370 @@
+{
+  "description": "Compact team working set; see README for omitted reference files and pending deliverables.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 196,
+      "sha256": "16d61c4abd577af01ab2c31d4c491fc6dcbcb41c4eb9e95ec88f01f8383ac151"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5594,
+      "sha256": "7d1765bde1b6c6e6d8e29f1f6986a9fd2cca53f4ec856971341e668f718994c4"
+    },
+    {
+      "path": "references/data/fdot_source_page_72.png",
+      "bytes": 460132,
+      "sha256": "dd04dab7869ac2049d74588abef9bd173aa11bf86a7a3e7217eca18697f019bd"
+    },
+    {
+      "path": "references/data/palm_bay_baseline_extraction.json",
+      "bytes": 1547,
+      "sha256": "ce137056b0b4c1a8b78f21c3fa759edf43971a51f6200dee1e2995bd4db86524"
+    },
+    {
+      "path": "reports/project MS2 - group 191.pdf",
+      "bytes": 57052,
+      "sha256": "00032d4406e8ad42669096be3f84aeeabedafe4faa5bcff45b5c8d20f9ad81fa"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 137,
+      "sha256": "344f6bb86ddd1e224a11bae96cf73d368c183e638bfbba1e08e55a66a0e5112c"
+    },
+    {
+      "path": "restaurant_project/experiments/experiment_plan.json",
+      "bytes": 6740,
+      "sha256": "b83df994d09629e774bd98149e88a9778de60d35459abcd238949adad399a193"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_large/S0.out",
+      "bytes": 1353351,
+      "sha256": "ecb23c53dba9a7f12591b18f981e5c30d9ffe9ba6c76968a723e5cb3b8268ff2"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_large/S1.out",
+      "bytes": 1353317,
+      "sha256": "86941267b9697d7fff48b1387dee62b4f01517206e195d21b8c9397f4a06ce85"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_large/S2.out",
+      "bytes": 1353343,
+      "sha256": "0e5a3bbec3f3b12a5fa5cddd0ca1ea74effca3329f458216015aa50414d083b8"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_large/S3.out",
+      "bytes": 1353311,
+      "sha256": "fc92cae29659c47242655d70ce1ed8075d57b7a023363edeba27ca32128295ee"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_large/S4.out",
+      "bytes": 1353348,
+      "sha256": "cfbe40372fdcc46ac51f4850ef03994c8abda20230dcd852b5e948a075cf4470"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_small/S0.out",
+      "bytes": 1353354,
+      "sha256": "519654e24bd0739efe2d9dbf9807f70b423736bb5f593ab9c4c9c1402a8d39f3"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_small/S1.out",
+      "bytes": 1353314,
+      "sha256": "c18594cab4ad03368c28fb05ce35f327f08d284894913e5c588ec7d74610a484"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_small/S2.out",
+      "bytes": 1353353,
+      "sha256": "54b82110b2e3d620a9518b71212455963442fc6cd400d012b08a6394812f3b75"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_small/S3.out",
+      "bytes": 1353301,
+      "sha256": "45097245148c926768702672effa2a43203892947b99b2f4200e3d7fc6c54eba"
+    },
+    {
+      "path": "restaurant_project/experiments/initial_small/S4.out",
+      "bytes": 1353340,
+      "sha256": "93655d255bb2aaf38f1d6e68b43fa3d3138d420e305ea40e9728c7d64a61a8bb"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S0.doe",
+      "bytes": 1291776,
+      "sha256": "9182d3523f3ccfa73ac60a776b270c66666055a3c5b8af26f40cc591bff665db"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S0.out",
+      "bytes": 3380309,
+      "sha256": "c05687f173c89ea0e07afdd03a586475533ae1730d91f327ae3848796db15cc0"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S1.doe",
+      "bytes": 1291776,
+      "sha256": "e2da0086afb17e92f791b5bcd5f3415308a6c76883c7be65d0052e2ffc55c0d6"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S1.out",
+      "bytes": 3380247,
+      "sha256": "7174284db16296f7cd724360f0ab73b3f87bd375781a6ca908901d3407191ea7"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S2.doe",
+      "bytes": 1291776,
+      "sha256": "83bad883dde5f762d8ef3290bf686edad861453800634974c766c9a19bcd0ab4"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S2.out",
+      "bytes": 3380299,
+      "sha256": "612306fc86a656fc0093f7cccc728429db7bcf28974ea50fb12c4a1fe9b7cec7"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S3.doe",
+      "bytes": 1291776,
+      "sha256": "4e0a43cefc675b5a557b053b87be896122d025bc99403bd30a51b3134e5aae18"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S3.out",
+      "bytes": 3380222,
+      "sha256": "93e7ff96129429581903dc3fdbddda9c61e5ecee5688b277a4ac50747b83ef1a"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S4.doe",
+      "bytes": 1291776,
+      "sha256": "c80972b301df333f45132fb3e119a8bf23976fa655e4ce6cb31553dffa9d9c27"
+    },
+    {
+      "path": "restaurant_project/experiments/main/S4.out",
+      "bytes": 3380297,
+      "sha256": "40c60dd8f4be3314d850a2ec87ed2d9b74bb8e910236e321d9bfd99f87c28f60"
+    },
+    {
+      "path": "restaurant_project/experiments/staffing_findings.txt",
+      "bytes": 9929,
+      "sha256": "7c1c99b35163026c533a0de206702451dc863cdc927679641bcee7e6de065ec4"
+    },
+    {
+      "path": "restaurant_project/experiments/staffing_results.json",
+      "bytes": 3408632,
+      "sha256": "85679e4f7004ab984ee17cfcca98dd923a761449578c311b1afb643e96af35e4"
+    },
+    {
+      "path": "restaurant_project/experiments/utilization_confidence_intervals.png",
+      "bytes": 119029,
+      "sha256": "2ed74c736e035424ab9ad7cb7d790e837ccd3c176ce211b5205c71d489adc03e"
+    },
+    {
+      "path": "restaurant_project/experiments/utilization_confidence_intervals.svg",
+      "bytes": 103282,
+      "sha256": "5f4c2d23e23b2d57c662637f8dd342e956069b70dd760db4ef93125a87193fbc"
+    },
+    {
+      "path": "restaurant_project/experiments/waiting_confidence_intervals.png",
+      "bytes": 138562,
+      "sha256": "4388efc592439ad040ef4b6da702e1bb8beddfcc54c4cbbb62b16d3d6863e3db"
+    },
+    {
+      "path": "restaurant_project/experiments/waiting_confidence_intervals.svg",
+      "bytes": 87687,
+      "sha256": "e17c6d054d5b00f4340ba36147c5d87837d3c60b29f6dbd2bb7d6d9546790860"
+    },
+    {
+      "path": "restaurant_project/experiments/walk_high/S0.out",
+      "bytes": 1353412,
+      "sha256": "cdc789a8d3ff1a456e6f246be236515cef84c067e068ca1ce2ebc92e6c4e9a2d"
+    },
+    {
+      "path": "restaurant_project/experiments/walk_high/S1.out",
+      "bytes": 1353368,
+      "sha256": "fc1899157ba66044036281e6024f2b1784d6ab86619eb72e0a646014e3516edf"
+    },
+    {
+      "path": "restaurant_project/experiments/walk_high/S4.out",
+      "bytes": 1353374,
+      "sha256": "f197e65b4b49614df9be23b27ed3aa30f081a06f43e0ee348a0a3299c2b03214"
+    },
+    {
+      "path": "restaurant_project/experiments/walk_low/S0.out",
+      "bytes": 1353288,
+      "sha256": "e4eaaf22a73950f35385d01018e179146e73471a9182e32e0139d3eb7c28a044"
+    },
+    {
+      "path": "restaurant_project/experiments/walk_low/S1.out",
+      "bytes": 1353268,
+      "sha256": "d865dbee9c620b9de467b3890d8528d0a76df3914fbe0b08b87816d83e8b69d0"
+    },
+    {
+      "path": "restaurant_project/experiments/walk_low/S4.out",
+      "bytes": 1353305,
+      "sha256": "c29f0f29904a2946e3dceb4364dda287281184ca6828783ee76ac31f4484e2af"
+    },
+    {
+      "path": "restaurant_project/submission_support/COURSE_SCOPE.txt",
+      "bytes": 3938,
+      "sha256": "df51256c770aa9db998eda545897c16510c32c68e9c01ed0cd5b5a1769bba334"
+    },
+    {
+      "path": "restaurant_project/submission_support/initial_congestion.png",
+      "bytes": 139797,
+      "sha256": "88cb0086a3af2f64a362ad7cbe323011dbb5f851cb08d56ecc42e6793535a4f5"
+    },
+    {
+      "path": "restaurant_project/submission_support/initial_congestion.svg",
+      "bytes": 100459,
+      "sha256": "6d406b7a6d196732d5447654565376f015047c9ddeeb1b8f8199ee8af37ed932"
+    },
+    {
+      "path": "restaurant_project/submission_support/initial_congestion_findings.txt",
+      "bytes": 4914,
+      "sha256": "88950f69d87bc2ce4d142d078092675b60a890e99b555c5d1fe158ce60da9833"
+    },
+    {
+      "path": "restaurant_project/submission_support/initial_congestion_results.json",
+      "bytes": 1882453,
+      "sha256": "983ad1cc7b85f84ec2bb6299325895b3ea943c36725ed97b0b77ac531a8688d6"
+    },
+    {
+      "path": "restaurant_project/submission_support/input_distribution_notes.txt",
+      "bytes": 1802,
+      "sha256": "8977a97201b4452f5a4399657a366c4cfe701bf1baf309bd6a6d3bd5115807a4"
+    },
+    {
+      "path": "restaurant_project/submission_support/input_distributions.png",
+      "bytes": 169316,
+      "sha256": "8db7396336bc310698c459f2c48b44e9123c17d55f5201d80694eb101aee8acb"
+    },
+    {
+      "path": "restaurant_project/submission_support/input_distributions.svg",
+      "bytes": 137338,
+      "sha256": "dc5e608ed29c5e196810bb234d1a6cc7aeb802e6f11670cc80e1c15cf19d55c9"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_Check.doe",
+      "bytes": 1294336,
+      "sha256": "668a46d63efc33737c1230481b7f3146cb4ca463694cb41384182c705c73a9c3"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_Check.out",
+      "bytes": 6778,
+      "sha256": "9b1a40317e6f61b8a127b7c7c09a5956025182a30f3f7df3d3d9031ad036a2f7"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_Check_runcheck.json",
+      "bytes": 348,
+      "sha256": "3ff0474c548cb7a88500628fc873f048aa9ee85c7ecffd0e6e47972542cb85c5"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_NoDrive.doe",
+      "bytes": 1294336,
+      "sha256": "d574df66ce2b186121de0aa1fb447e4d9b0860cddfa4324ce22dd93f9c3e9360"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_NoDrive.out",
+      "bytes": 22375,
+      "sha256": "4c2dfbad9df60082d0fadf1eae033e6de24178425601f2eb267f5e7961ece332"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_NoDrive_runcheck.json",
+      "bytes": 367,
+      "sha256": "4fc56f4b8a149ff024d1eee5ea249d3043c6f60de4c2c60481ef4e1b91d99710"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_NoWalk.doe",
+      "bytes": 1294336,
+      "sha256": "e90dd3a53a8a0e6e96de221f4703f8c324ee8b5d76d253f8ee7f7e846cb7f7b8"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_NoWalk.out",
+      "bytes": 22392,
+      "sha256": "1a862f988db00b22671cb32bf029ae7a4d1b97ae477eb3dec71e502eb50e6718"
+    },
+    {
+      "path": "restaurant_project/v2/checks/FF_NoWalk_runcheck.json",
+      "bytes": 364,
+      "sha256": "1c2a7c6d7f88cceaac4b793096358f468c29a50062e1549e925eb7e878cd2d1f"
+    },
+    {
+      "path": "restaurant_project/v2/FF_V2.doe",
+      "bytes": 1281536,
+      "sha256": "c4589dbaa3369d50d8d1425dc77a61d990c9362536c52061437554ef926c4a2e"
+    },
+    {
+      "path": "restaurant_project/v2/FF_V2.out",
+      "bytes": 204822,
+      "sha256": "09285c85525cc90b50eeb5fc16796bc87c670d67a82005a8733bd42a0184ccb7"
+    },
+    {
+      "path": "restaurant_project/v2/FF_V2_manifest.json",
+      "bytes": 1726,
+      "sha256": "d42d086ffb49831c9f61c6ac5e30ef7d8c8d66e54e5f4d50aaac7be0748159b3"
+    },
+    {
+      "path": "restaurant_project/v2/FF_V2_runcheck.json",
+      "bytes": 367,
+      "sha256": "302e9db266ac3f6d4591d658433edc32c40cbfccde54454d0dc16cefc66d5aff"
+    },
+    {
+      "path": "restaurant_project/v2/README_V2.txt",
+      "bytes": 11064,
+      "sha256": "1bb11fc2768adc8a3bbb982785dfa7419ec387469892063201f5d79ba9e90e29"
+    },
+    {
+      "path": "restaurant_project/v2/service_inputs.json",
+      "bytes": 9164,
+      "sha256": "bf1a72080107dbd6ecd48c13409ed62a3867838ecb5e04d91c4d6246b89e6c66"
+    },
+    {
+      "path": "restaurant_project/v2/validation_v2.json",
+      "bytes": 9715,
+      "sha256": "f13c3c2318330e0441740fcbddd891902d2411e55b4e3eab06121ee37a08f9c7"
+    },
+    {
+      "path": "scripts/analyze_initial_congestion.py",
+      "bytes": 5955,
+      "sha256": "f1bac1bd64ca6e674800923b35613a532ac7c363bd7db62cd1bf2b2b62cbfa5e"
+    },
+    {
+      "path": "scripts/analyze_staffing.py",
+      "bytes": 7002,
+      "sha256": "870d3b6deb6d80fff85a4bbf2ac0d2ec746d30b1b89848456cd9151defbd1517"
+    },
+    {
+      "path": "scripts/build_restaurant_v2.ps1",
+      "bytes": 12437,
+      "sha256": "6ab4b218828eb7702397c101176abc195b02840a849a4bad900bc9e1c6ab2504"
+    },
+    {
+      "path": "scripts/export_staffing_findings.py",
+      "bytes": 14523,
+      "sha256": "7174c2a9e03318e81c5ba861a44831bfc7a316aa47e223afedfd08f1df211080"
+    },
+    {
+      "path": "scripts/extract_fdot_variability.py",
+      "bytes": 9531,
+      "sha256": "eef473a2b9661f66ecbc163cecf87ef5707982bf2e40089911db3c7b2b232cdb"
+    },
+    {
+      "path": "scripts/plot_initial_congestion.py",
+      "bytes": 2407,
+      "sha256": "936548f620e500fba15c1c8ff90c37d58fae7e7f62a7133674621904028e1c8f"
+    },
+    {
+      "path": "scripts/plot_input_distributions.py",
+      "bytes": 4478,
+      "sha256": "9de0f202e7c437c411eb2bdc1c92b91f63f66a1da07e5cd6cb27d545b89bfda0"
+    },
+    {
+      "path": "scripts/prepare_staffing_plan.py",
+      "bytes": 4935,
+      "sha256": "9afe0b8a56b8a55c42ffa5a0b2a0f5d139c59f343367920c279447e98282a881"
+    },
+    {
+      "path": "scripts/staffing_experiments.ps1",
+      "bytes": 9732,
+      "sha256": "93b1c1bef9070cd15e2e1567fbff22cdf42f752fdf9b32f7deb5ac94b17dbcc9"
+    },
+    {
+      "path": "scripts/validate_restaurant_v2.py",
+      "bytes": 5747,
+      "sha256": "3454b1061340bb8542918921b63d8aaa11472ee1fd1eb5f38e35e4048b686173"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Arena generates these locally; native models and .out evidence are tracked.
+*.Backup.doe
+*.db
+*.ldb
+*.dsn
+*.p
+*.err
+*_rpt.xlsm
+*.sim
+__pycache__/
+*.pyc
+.venv/
+.env
+tmp/
+.DS_Store

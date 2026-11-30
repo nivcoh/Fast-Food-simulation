@@ -1,0 +1,3 @@
+# Python standard library handles extraction, checks and confidence intervals.
+# Required only for figure exports:
+matplotlib>=3.9,<4
