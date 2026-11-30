@@ -1,0 +1,316 @@
+
+                                      ARENA Simulation Results
+                                              pankovsk
+
+                                  Summary for Replication 1 of 3
+
+Project: Fast Food V2 NoDrive - FDOT Appendix B Palm Bay             Run execution date :11/28/2026
+Analyst: Project Group 191                                           Model revision date:11/28/2026
+
+Replication ended at time      : 60.0 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Walk In Customer.VATime                     1.9827     (Insuf)    .64145     3.2465         18    
+Walk In Customer.NVATime                    .00000     (Insuf)    .00000     .00000         18    
+Walk In Customer.WaitTime                   1.0097     (Insuf)    .00000     3.8695         18    
+Walk In Customer.TranTime                   .00000     (Insuf)    .00000     .00000         18    
+Walk In Customer.OtherTime                  .00000     (Insuf)    .00000     .00000         18    
+Walk In Customer.TotalTime                  2.9925     (Insuf)    .64145     6.1089         18    
+Entity 1.VATime                                 --         --         --         --          0
+Entity 1.NVATime                                --         --         --         --          0
+Entity 1.WaitTime                               --         --         --         --          0
+Entity 1.TranTime                               --         --         --         --          0
+Entity 1.OtherTime                              --         --         --         --          0
+Entity 1.TotalTime                              --         --         --         --          0
+Drive Thru Customer.VATime                      --         --         --         --          0
+Drive Thru Customer.NVATime                     --         --         --         --          0
+Drive Thru Customer.WaitTime                    --         --         --         --          0
+Drive Thru Customer.TranTime                    --         --         --         --          0
+Drive Thru Customer.OtherTime                   --         --         --         --          0
+Drive Thru Customer.TotalTime                   --         --         --         --          0
+Walk Order And Pay.Queue.WaitingTime        1.0097     (Insuf)    .00000     3.8695         18    
+DT Pickup.Queue.WaitingTime                     --         --         --         --          0
+Walk Food Handoff.Queue.WaitingTime         .00000     (Insuf)    .00000     .00000         18    
+DT Order.Queue.WaitingTime                      --         --         --         --          0
+DT Pay.Queue.WaitingTime                        --         --         --         --          0
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Walk In Customer.WIP                        .89776     (Insuf)    .00000     4.0000     .00000    
+Entity 1.WIP                                .00000     (Insuf)    .00000     1.0000     .00000    
+Drive Thru Customer.WIP                     .00000     (Insuf)    .00000     .00000     .00000    
+DT Cashier.NumberBusy                       .00000     (Insuf)    .00000     .00000     .00000    
+DT Cashier.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+DT Cashier.Utilization                      .00000     (Insuf)    .00000     .00000     .00000    
+DT Pickup Window.NumberBusy                 .00000     (Insuf)    .00000     .00000     .00000    
+DT Pickup Window.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+DT Pickup Window.Utilization                .00000     (Insuf)    .00000     .00000     .00000    
+DT Order Takers.NumberBusy                  .00000     (Insuf)    .00000     .00000     .00000    
+DT Order Takers.NumberScheduled             2.0000     (Insuf)    2.0000     2.0000     2.0000    
+DT Order Takers.Utilization                 .00000     (Insuf)    .00000     .00000     .00000    
+Counter Cashier.NumberBusy                  .45121     (Insuf)    .00000     1.0000     .00000    
+Counter Cashier.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Counter Cashier.Utilization                 .45121     (Insuf)    .00000     1.0000     .00000    
+Shared Expediter.NumberBusy                 .14363     (Insuf)    .00000     1.0000     .00000    
+Shared Expediter.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Shared Expediter.Utilization                .14363     (Insuf)    .00000     1.0000     .00000    
+Walk Order And Pay.Queue.NumberInQueue      .30292     (Insuf)    .00000     3.0000     .00000    
+DT Pickup.Queue.NumberInQueue               .00000     (Insuf)    .00000     .00000     .00000    
+Walk Food Handoff.Queue.NumberInQueue       .00000     (Insuf)    .00000     .00000     .00000    
+DT Order.Queue.NumberInQueue                .00000     (Insuf)    .00000     .00000     .00000    
+DT Pay.Queue.NumberInQueue                  .00000     (Insuf)    .00000     .00000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Walk In Customer.NumberIn                   18.000    
+Walk In Customer.NumberOut                  18.000    
+Entity 1.NumberIn                           1.0000    
+Entity 1.NumberOut                          1.0000    
+Drive Thru Customer.NumberIn                .00000    
+Drive Thru Customer.NumberOut               .00000    
+DT Cashier.NumberSeized                     .00000    
+DT Cashier.ScheduledUtilization             .00000    
+DT Pickup Window.NumberSeized               .00000    
+DT Pickup Window.ScheduledUtilization       .00000    
+DT Order Takers.NumberSeized                .00000    
+DT Order Takers.ScheduledUtilization        .00000    
+Counter Cashier.NumberSeized                18.000    
+Counter Cashier.ScheduledUtilization        .45121    
+Shared Expediter.NumberSeized               18.000    
+Shared Expediter.ScheduledUtilization       .14363    
+System.NumberOut                            18.000    
+
+Beginning replication 2 of 3
+
+                                      ARENA Simulation Results
+                                              pankovsk
+
+                                  Summary for Replication 2 of 3
+
+Project: Fast Food V2 NoDrive - FDOT Appendix B Palm Bay             Run execution date :11/28/2026
+Analyst: Project Group 191                                           Model revision date:11/28/2026
+
+Replication ended at time      : 66.323042 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Walk In Customer.VATime                     2.1265     (Insuf)    .70659     7.1252         21    
+Walk In Customer.NVATime                    .00000     (Insuf)    .00000     .00000         21    
+Walk In Customer.WaitTime                   .86696     (Insuf)    .00000     5.8857         21    
+Walk In Customer.TranTime                   .00000     (Insuf)    .00000     .00000         21    
+Walk In Customer.OtherTime                  .00000     (Insuf)    .00000     .00000         21    
+Walk In Customer.TotalTime                  2.9935     (Insuf)    .99638     7.1252         21    
+Entity 1.VATime                                 --         --         --         --          0
+Entity 1.NVATime                                --         --         --         --          0
+Entity 1.WaitTime                               --         --         --         --          0
+Entity 1.TranTime                               --         --         --         --          0
+Entity 1.OtherTime                              --         --         --         --          0
+Entity 1.TotalTime                              --         --         --         --          0
+Drive Thru Customer.VATime                      --         --         --         --          0
+Drive Thru Customer.NVATime                     --         --         --         --          0
+Drive Thru Customer.WaitTime                    --         --         --         --          0
+Drive Thru Customer.TranTime                    --         --         --         --          0
+Drive Thru Customer.OtherTime                   --         --         --         --          0
+Drive Thru Customer.TotalTime                   --         --         --         --          0
+Walk Order And Pay.Queue.WaitingTime        .86696     (Insuf)    .00000     5.8857         21    
+DT Pickup.Queue.WaitingTime                     --         --         --         --          0
+Walk Food Handoff.Queue.WaitingTime         .00000     (Insuf)    .00000     .00000         21    
+DT Order.Queue.WaitingTime                      --         --         --         --          0
+DT Pay.Queue.WaitingTime                        --         --         --         --          0
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Walk In Customer.WIP                        .94786     (Insuf)    .00000     3.0000     .00000    
+Entity 1.WIP                                .00000     (Insuf)    .00000     1.0000     .00000    
+Drive Thru Customer.WIP                     .00000     (Insuf)    .00000     .00000     .00000    
+DT Cashier.NumberBusy                       .00000     (Insuf)    .00000     .00000     .00000    
+DT Cashier.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+DT Cashier.Utilization                      .00000     (Insuf)    .00000     .00000     .00000    
+DT Pickup Window.NumberBusy                 .00000     (Insuf)    .00000     .00000     .00000    
+DT Pickup Window.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+DT Pickup Window.Utilization                .00000     (Insuf)    .00000     .00000     .00000    
+DT Order Takers.NumberBusy                  .00000     (Insuf)    .00000     .00000     .00000    
+DT Order Takers.NumberScheduled             2.0000     (Insuf)    2.0000     2.0000     2.0000    
+DT Order Takers.Utilization                 .00000     (Insuf)    .00000     .00000     .00000    
+Counter Cashier.NumberBusy                  .58078     (Insuf)    .00000     1.0000     .00000    
+Counter Cashier.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Counter Cashier.Utilization                 .58078     (Insuf)    .00000     1.0000     .00000    
+Shared Expediter.NumberBusy                 .09257     (Insuf)    .00000     1.0000     .00000    
+Shared Expediter.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Shared Expediter.Utilization                .09257     (Insuf)    .00000     1.0000     .00000    
+Walk Order And Pay.Queue.NumberInQueue      .27451     (Insuf)    .00000     2.0000     .00000    
+DT Pickup.Queue.NumberInQueue               .00000     (Insuf)    .00000     .00000     .00000    
+Walk Food Handoff.Queue.NumberInQueue       .00000     (Insuf)    .00000     .00000     .00000    
+DT Order.Queue.NumberInQueue                .00000     (Insuf)    .00000     .00000     .00000    
+DT Pay.Queue.NumberInQueue                  .00000     (Insuf)    .00000     .00000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Walk In Customer.NumberIn                   22.000    
+Walk In Customer.NumberOut                  22.000    
+Entity 1.NumberIn                           1.0000    
+Entity 1.NumberOut                          1.0000    
+Drive Thru Customer.NumberIn                .00000    
+Drive Thru Customer.NumberOut               .00000    
+DT Cashier.NumberSeized                     .00000    
+DT Cashier.ScheduledUtilization             .00000    
+DT Pickup Window.NumberSeized               .00000    
+DT Pickup Window.ScheduledUtilization       .00000    
+DT Order Takers.NumberSeized                .00000    
+DT Order Takers.ScheduledUtilization        .00000    
+Counter Cashier.NumberSeized                21.000    
+Counter Cashier.ScheduledUtilization        .58078    
+Shared Expediter.NumberSeized               21.000    
+Shared Expediter.ScheduledUtilization       .09257    
+System.NumberOut                            21.000    
+
+Beginning replication 3 of 3
+
+                                      ARENA Simulation Results
+                                              pankovsk
+
+                                  Summary for Replication 3 of 3
+
+Project: Fast Food V2 NoDrive - FDOT Appendix B Palm Bay             Run execution date :11/28/2026
+Analyst: Project Group 191                                           Model revision date:11/28/2026
+
+Replication ended at time      : 61.963773 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Walk In Customer.VATime                     1.8905     (Insuf)    .90991     3.5661         28    
+Walk In Customer.NVATime                    .00000     (Insuf)    .00000     .00000         28    
+Walk In Customer.WaitTime                   1.2624     (Insuf)    .00000     4.9318         28    
+Walk In Customer.TranTime                   .00000     (Insuf)    .00000     .00000         28    
+Walk In Customer.OtherTime                  .00000     (Insuf)    .00000     .00000         28    
+Walk In Customer.TotalTime                  3.1529     (Insuf)    1.0601     7.3998         28    
+Entity 1.VATime                                 --         --         --         --          0
+Entity 1.NVATime                                --         --         --         --          0
+Entity 1.WaitTime                               --         --         --         --          0
+Entity 1.TranTime                               --         --         --         --          0
+Entity 1.OtherTime                              --         --         --         --          0
+Entity 1.TotalTime                              --         --         --         --          0
+Drive Thru Customer.VATime                      --         --         --         --          0
+Drive Thru Customer.NVATime                     --         --         --         --          0
+Drive Thru Customer.WaitTime                    --         --         --         --          0
+Drive Thru Customer.TranTime                    --         --         --         --          0
+Drive Thru Customer.OtherTime                   --         --         --         --          0
+Drive Thru Customer.TotalTime                   --         --         --         --          0
+Walk Order And Pay.Queue.WaitingTime        1.2624     (Insuf)    .00000     4.9318         28    
+DT Pickup.Queue.WaitingTime                     --         --         --         --          0
+Walk Food Handoff.Queue.WaitingTime         .00000     (Insuf)    .00000     .00000         28    
+DT Order.Queue.WaitingTime                      --         --         --         --          0
+DT Pay.Queue.WaitingTime                        --         --         --         --          0
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Walk In Customer.WIP                        1.4247     (Insuf)    .00000     5.0000     .00000    
+Entity 1.WIP                                .00000     (Insuf)    .00000     1.0000     .00000    
+Drive Thru Customer.WIP                     .00000     (Insuf)    .00000     .00000     .00000    
+DT Cashier.NumberBusy                       .00000     (Insuf)    .00000     .00000     .00000    
+DT Cashier.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+DT Cashier.Utilization                      .00000     (Insuf)    .00000     .00000     .00000    
+DT Pickup Window.NumberBusy                 .00000     (Insuf)    .00000     .00000     .00000    
+DT Pickup Window.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+DT Pickup Window.Utilization                .00000     (Insuf)    .00000     .00000     .00000    
+DT Order Takers.NumberBusy                  .00000     (Insuf)    .00000     .00000     .00000    
+DT Order Takers.NumberScheduled             2.0000     (Insuf)    2.0000     2.0000     2.0000    
+DT Order Takers.Utilization                 .00000     (Insuf)    .00000     .00000     .00000    
+Counter Cashier.NumberBusy                  .70499     (Insuf)    .00000     1.0000     .00000    
+Counter Cashier.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Counter Cashier.Utilization                 .70499     (Insuf)    .00000     1.0000     .00000    
+Shared Expediter.NumberBusy                 .14930     (Insuf)    .00000     1.0000     .00000    
+Shared Expediter.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Shared Expediter.Utilization                .14930     (Insuf)    .00000     1.0000     .00000    
+Walk Order And Pay.Queue.NumberInQueue      .57047     (Insuf)    .00000     3.0000     .00000    
+DT Pickup.Queue.NumberInQueue               .00000     (Insuf)    .00000     .00000     .00000    
+Walk Food Handoff.Queue.NumberInQueue       .00000     (Insuf)    .00000     .00000     .00000    
+DT Order.Queue.NumberInQueue                .00000     (Insuf)    .00000     .00000     .00000    
+DT Pay.Queue.NumberInQueue                  .00000     (Insuf)    .00000     .00000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Walk In Customer.NumberIn                   29.000    
+Walk In Customer.NumberOut                  29.000    
+Entity 1.NumberIn                           1.0000    
+Entity 1.NumberOut                          1.0000    
+Drive Thru Customer.NumberIn                .00000    
+Drive Thru Customer.NumberOut               .00000    
+DT Cashier.NumberSeized                     .00000    
+DT Cashier.ScheduledUtilization             .00000    
+DT Pickup Window.NumberSeized               .00000    
+DT Pickup Window.ScheduledUtilization       .00000    
+DT Order Takers.NumberSeized                .00000    
+DT Order Takers.ScheduledUtilization        .00000    
+Counter Cashier.NumberSeized                28.000    
+Counter Cashier.ScheduledUtilization        .70499    
+Shared Expediter.NumberSeized               28.000    
+Shared Expediter.ScheduledUtilization       .14930    
+System.NumberOut                            28.000    
+
+
+                                      ARENA Simulation Results
+                                              pankovsk
+
+                                  Output Summary for 3 Replications
+
+Project: Fast Food V2 NoDrive - FDOT Appendix B Palm Bay             Run execution date :11/28/2026
+Analyst: Project Group 191                                           Model revision date:11/28/2026
+
+
+                                             OUTPUTS
+
+Identifier                                 Average    Half-width Minimum    Maximum # Replications
+___________________________________________________________________________________________________
+
+Walk In Customer.NumberIn                   23.000     13.832     18.000     29.000     3
+Walk In Customer.NumberOut                  23.000     13.832     18.000     29.000     3
+Entity 1.NumberIn                           1.0000     .00000     1.0000     1.0000     3
+Entity 1.NumberOut                          1.0000     .00000     1.0000     1.0000     3
+Drive Thru Customer.NumberIn                .00000     .00000     .00000     .00000     3
+Drive Thru Customer.NumberOut               .00000     .00000     .00000     .00000     3
+DT Cashier.NumberSeized                     .00000     .00000     .00000     .00000     3
+DT Cashier.ScheduledUtilization             .00000     .00000     .00000     .00000     3
+DT Pickup Window.NumberSeized               .00000     .00000     .00000     .00000     3
+DT Pickup Window.ScheduledUtilization       .00000     .00000     .00000     .00000     3
+DT Order Takers.NumberSeized                .00000     .00000     .00000     .00000     3
+DT Order Takers.ScheduledUtilization        .00000     .00000     .00000     .00000     3
+Counter Cashier.NumberSeized                22.333     12.748     18.000     28.000     3
+Counter Cashier.ScheduledUtilization        .57899     .31525     .45121     .70499     3
+Shared Expediter.NumberSeized               22.333     12.748     18.000     28.000     3
+Shared Expediter.ScheduledUtilization       .12850     .07762     .09257     .14930     3
+System.NumberOut                            22.333     12.748     18.000     28.000     3
+
+Simulation run time: 0.03 minutes.
+Simulation run complete.

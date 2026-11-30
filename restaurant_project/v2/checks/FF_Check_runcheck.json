@@ -1,0 +1,13 @@
+{
+    "Variant":  "Verify",
+    "EndTime":  10,
+    "Counters":  {
+                     "vInSystem":  0,
+                     "vAdmittedWalk":  3,
+                     "vCompletedDT":  3,
+                     "vAdmittedDT":  3,
+                     "vCompletedWalk":  3
+                 },
+    "Replications":  "1",
+    "State":  12
+}

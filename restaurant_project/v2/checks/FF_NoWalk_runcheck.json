@@ -1,0 +1,13 @@
+{
+    "Variant":  "NoWalk",
+    "EndTime":  61.9750969423282,
+    "Counters":  {
+                     "vInSystem":  0,
+                     "vAdmittedWalk":  0,
+                     "vCompletedDT":  44,
+                     "vAdmittedDT":  44,
+                     "vCompletedWalk":  0
+                 },
+    "Replications":  "3",
+    "State":  12
+}

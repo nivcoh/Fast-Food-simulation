@@ -1,0 +1,13 @@
+{
+    "Variant":  "NoDrive",
+    "EndTime":  61.963772770012959,
+    "Counters":  {
+                     "vInSystem":  0,
+                     "vAdmittedWalk":  28,
+                     "vCompletedDT":  0,
+                     "vAdmittedDT":  0,
+                     "vCompletedWalk":  28
+                 },
+    "Replications":  "3",
+    "State":  12
+}

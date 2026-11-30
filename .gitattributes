@@ -1,0 +1,2 @@
+# Preserve source bytes so the supplied SHA-256 manifest stays reproducible.
+* -text

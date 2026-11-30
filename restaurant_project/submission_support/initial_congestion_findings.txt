@@ -1,0 +1,82 @@
+INITIAL CONGESTION CHECK - GROUP 191
+
+Question: does the staffing recommendation change if orders are already present
+at the beginning of the lunch study? These are assumed initial conditions,
+not observed noon queues. The original empty-start results remain unchanged.
+
+Design: 200 independent replications per policy in each of two conditions.
+Small initial group: 3 drive-thru orders and 2 walk-in orders at time zero.
+Larger initial group: 6 drive-thru orders and 4 walk-in orders at time zero.
+All initial orders enter their first service stage at time zero. Idle workers
+start serving immediately; excess orders wait. No order starts partway through
+payment or pickup. New arrivals continue at baseline rates for 60 minutes.
+All orders finish before termination. Service distributions and staffing policies
+are unchanged. Each condition uses matched inputs across staffing policies.
+
+The estimand is mean remaining queue waiting after time zero for all modeled
+orders (initial orders plus new arrivals), averaged across replications.
+Unknown waiting before time zero is excluded. Channel means are combined with
+the original fixed weights 0.648 drive-thru / 0.352 walk-in.
+Utilization includes the full replication and drain. These stress tests do not
+reconstruct the restaurant at noon or estimate steady-state operation.
+
+RESULTS: seconds, mean [pointwise 95% CI]
+
+initial_small
+Policy   Drive-thru                 Walk-in                    Weighted
+S0       34.9 [32.3, 37.6]          96.8 [87.3, 106.2]         56.7 [52.7, 60.8]
+S1       35.9 [33.3, 38.5]          23.8 [21.1, 26.5]          31.6 [29.3, 34.0]
+S2       29.4 [27.3, 31.5]          82.2 [73.0, 91.4]          48.0 [44.5, 51.4]
+S3       29.5 [27.4, 31.6]          6.5 [5.5, 7.4]             21.4 [20.0, 22.8]
+S4       119.9 [109.9, 129.9]       21.8 [19.1, 24.6]          85.4 [78.6, 92.1]
+
+Paired changes versus baseline; negative favors the alternative.
+Simultaneous 95% intervals adjust for all 30 comparisons within this condition.
+S1 minus S0, weighted wait: -25.1 [-29.9, -20.2] seconds
+S2 minus S0, weighted wait: -8.7 [-11.2, -6.2] seconds
+S3 minus S0, weighted wait: -35.3 [-41.0, -29.7] seconds
+S4 minus S0, weighted wait: 28.7 [18.0, 39.3] seconds
+S2 minus S1, weighted wait: 16.3 [11.1, 21.6] seconds
+
+initial_large
+Policy   Drive-thru                 Walk-in                    Weighted
+S0       55.0 [51.0, 58.9]          145.4 [132.6, 158.2]       86.8 [81.2, 92.4]
+S1       57.2 [53.1, 61.4]          40.5 [36.5, 44.4]          51.3 [47.7, 55.0]
+S2       47.3 [44.5, 50.2]          125.5 [113.0, 138.0]       74.8 [70.0, 79.6]
+S3       47.5 [44.6, 50.3]          17.1 [15.5, 18.8]          36.8 [34.9, 38.7]
+S4       181.4 [166.5, 196.3]       34.7 [31.5, 38.0]          129.8 [119.9, 139.7]
+
+Paired changes versus baseline; negative favors the alternative.
+Simultaneous 95% intervals adjust for all 30 comparisons within this condition.
+S1 minus S0, weighted wait: -35.5 [-42.0, -29.0] seconds
+S2 minus S0, weighted wait: -12.0 [-16.1, -7.8] seconds
+S3 minus S0, weighted wait: -50.0 [-57.7, -42.3] seconds
+S4 minus S0, weighted wait: 43.0 [28.2, 57.7] seconds
+S2 minus S1, weighted wait: 23.5 [15.7, 31.3] seconds
+
+INTERPRETATION
+The counter-cashier addition remains the stronger of the two tested one-person additions in both initial-order stress tests.
+The initial state affects waiting estimates, so report the empty-start assumption
+with the main results and cite these stress tests as a limited robustness check.
+Do not claim that this proves the correct initial state or removes all transient bias.
+
+WHY NO WARM-UP DELETION?
+MS2 proposed a warm-up. The final study instead defines a finite 60-minute
+arrival window followed by drain. We retain all modeled orders because their
+waiting is part of that finite-period question. Warm-up deletion would answer
+a different question; it is not automatically appropriate for every simulation.
+The empty start is assessed with the two alternative initial-order conditions.
+A longer pre-lunch simulation or measured noon state would be stronger future work.
+
+CHECKS
+All native reports completed; all admitted orders finished, all service counts
+and waiting totals reconcile, and counts and realized workloads match across
+policies in every replication. Counts also equal the corresponding empty-start
+arrival counts plus the specified initial orders in every replication.
+Each condition uses standard Create batch sizes
+at time zero; no unobserved customer records or pre-noon waiting are invented.
+Intervals cover Monte Carlo uncertainty conditional on model inputs. They do
+not include parameter estimation or structural uncertainty.
+
+Reproduce with staffing_experiments.ps1 -Action Run -Group initial_small
+and -Group initial_large, followed by python scripts/analyze_initial_congestion.py.

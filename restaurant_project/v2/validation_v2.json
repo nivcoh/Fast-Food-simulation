@@ -1,0 +1,324 @@
+{
+  "passed": true,
+  "replications_checked": 37,
+  "checks": [
+    "Grouped frequency lengths, nonnegative integer counts and multiple fit starts checked by extraction script",
+    "Native Arena simulation completed for every variant",
+    "Each customer traverses every required service station once",
+    "Shared expediter service count equals both channel counts combined",
+    "No customers remain and final admission/completion counters reconcile",
+    "Service, waiting and total-time tallies have the expected customer counts",
+    "Total time reconciles to service plus queue waiting within report rounding",
+    "Service durations vary in stochastic variants",
+    "Deterministic test has predictable shared-resource contention",
+    "Each channel can operate with the other turned off",
+    "No run hits the safety cap"
+  ],
+  "limits": "Implementation verification only. Does not establish empirical validity of walk-in proxies, staffing, tail extrapolation, initial state or omitted physical constraints.",
+  "runs": {
+    "FF_V2": [
+      {
+        "replication": 1,
+        "end_minutes": 63.286965,
+        "drive_completed": 50,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 1.1229,
+        "walk_mean_wait_minutes": 4.4982
+      },
+      {
+        "replication": 2,
+        "end_minutes": 60.873022,
+        "drive_completed": 40,
+        "walk_completed": 21,
+        "drive_mean_wait_minutes": 0.47888,
+        "walk_mean_wait_minutes": 0.80776
+      },
+      {
+        "replication": 3,
+        "end_minutes": 63.772178,
+        "drive_completed": 54,
+        "walk_completed": 25,
+        "drive_mean_wait_minutes": 0.57216,
+        "walk_mean_wait_minutes": 1.2977
+      },
+      {
+        "replication": 4,
+        "end_minutes": 61.301635,
+        "drive_completed": 39,
+        "walk_completed": 17,
+        "drive_mean_wait_minutes": 0.12871,
+        "walk_mean_wait_minutes": 0.57462
+      },
+      {
+        "replication": 5,
+        "end_minutes": 63.636536,
+        "drive_completed": 48,
+        "walk_completed": 21,
+        "drive_mean_wait_minutes": 0.49441,
+        "walk_mean_wait_minutes": 0.60134
+      },
+      {
+        "replication": 6,
+        "end_minutes": 62.431215,
+        "drive_completed": 43,
+        "walk_completed": 24,
+        "drive_mean_wait_minutes": 0.42035,
+        "walk_mean_wait_minutes": 1.3358
+      },
+      {
+        "replication": 7,
+        "end_minutes": 61.803586,
+        "drive_completed": 35,
+        "walk_completed": 22,
+        "drive_mean_wait_minutes": 0.17644,
+        "walk_mean_wait_minutes": 1.4169
+      },
+      {
+        "replication": 8,
+        "end_minutes": 61.999115,
+        "drive_completed": 39,
+        "walk_completed": 16,
+        "drive_mean_wait_minutes": 0.29725,
+        "walk_mean_wait_minutes": 0.30594
+      },
+      {
+        "replication": 9,
+        "end_minutes": 62.499947,
+        "drive_completed": 47,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 0.43588,
+        "walk_mean_wait_minutes": 0.94581
+      },
+      {
+        "replication": 10,
+        "end_minutes": 61.553137,
+        "drive_completed": 36,
+        "walk_completed": 20,
+        "drive_mean_wait_minutes": 0.3842,
+        "walk_mean_wait_minutes": 0.9607
+      },
+      {
+        "replication": 11,
+        "end_minutes": 61.586719,
+        "drive_completed": 45,
+        "walk_completed": 19,
+        "drive_mean_wait_minutes": 0.39684,
+        "walk_mean_wait_minutes": 1.0045
+      },
+      {
+        "replication": 12,
+        "end_minutes": 62.071913,
+        "drive_completed": 46,
+        "walk_completed": 19,
+        "drive_mean_wait_minutes": 0.62727,
+        "walk_mean_wait_minutes": 1.1318
+      },
+      {
+        "replication": 13,
+        "end_minutes": 60.692196,
+        "drive_completed": 45,
+        "walk_completed": 13,
+        "drive_mean_wait_minutes": 0.19619,
+        "walk_mean_wait_minutes": 0.14967
+      },
+      {
+        "replication": 14,
+        "end_minutes": 63.178687,
+        "drive_completed": 59,
+        "walk_completed": 15,
+        "drive_mean_wait_minutes": 0.59552,
+        "walk_mean_wait_minutes": 0.8255
+      },
+      {
+        "replication": 15,
+        "end_minutes": 60.864566,
+        "drive_completed": 48,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 0.71831,
+        "walk_mean_wait_minutes": 0.95886
+      },
+      {
+        "replication": 16,
+        "end_minutes": 62.01694,
+        "drive_completed": 39,
+        "walk_completed": 29,
+        "drive_mean_wait_minutes": 0.42001,
+        "walk_mean_wait_minutes": 1.3919
+      },
+      {
+        "replication": 17,
+        "end_minutes": 61.648282,
+        "drive_completed": 45,
+        "walk_completed": 22,
+        "drive_mean_wait_minutes": 0.66567,
+        "walk_mean_wait_minutes": 1.6288
+      },
+      {
+        "replication": 18,
+        "end_minutes": 62.69761,
+        "drive_completed": 46,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 0.34942,
+        "walk_mean_wait_minutes": 1.3375
+      },
+      {
+        "replication": 19,
+        "end_minutes": 60.403448,
+        "drive_completed": 45,
+        "walk_completed": 24,
+        "drive_mean_wait_minutes": 0.79286,
+        "walk_mean_wait_minutes": 0.95268
+      },
+      {
+        "replication": 20,
+        "end_minutes": 63.128174,
+        "drive_completed": 41,
+        "walk_completed": 24,
+        "drive_mean_wait_minutes": 0.75627,
+        "walk_mean_wait_minutes": 1.1827
+      },
+      {
+        "replication": 21,
+        "end_minutes": 62.798057,
+        "drive_completed": 44,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 0.40807,
+        "walk_mean_wait_minutes": 1.1325
+      },
+      {
+        "replication": 22,
+        "end_minutes": 62.500071,
+        "drive_completed": 38,
+        "walk_completed": 14,
+        "drive_mean_wait_minutes": 0.39352,
+        "walk_mean_wait_minutes": 0.83356
+      },
+      {
+        "replication": 23,
+        "end_minutes": 61.613172,
+        "drive_completed": 46,
+        "walk_completed": 25,
+        "drive_mean_wait_minutes": 0.35657,
+        "walk_mean_wait_minutes": 1.0706
+      },
+      {
+        "replication": 24,
+        "end_minutes": 62.060413,
+        "drive_completed": 40,
+        "walk_completed": 12,
+        "drive_mean_wait_minutes": 0.56948,
+        "walk_mean_wait_minutes": 0.3819
+      },
+      {
+        "replication": 25,
+        "end_minutes": 60.0,
+        "drive_completed": 48,
+        "walk_completed": 18,
+        "drive_mean_wait_minutes": 0.68822,
+        "walk_mean_wait_minutes": 0.95111
+      },
+      {
+        "replication": 26,
+        "end_minutes": 61.713178,
+        "drive_completed": 49,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 0.44033,
+        "walk_mean_wait_minutes": 1.0272
+      },
+      {
+        "replication": 27,
+        "end_minutes": 61.138894,
+        "drive_completed": 29,
+        "walk_completed": 24,
+        "drive_mean_wait_minutes": 0.16715,
+        "walk_mean_wait_minutes": 1.0011
+      },
+      {
+        "replication": 28,
+        "end_minutes": 61.187281,
+        "drive_completed": 40,
+        "walk_completed": 27,
+        "drive_mean_wait_minutes": 0.38372,
+        "walk_mean_wait_minutes": 2.2022
+      },
+      {
+        "replication": 29,
+        "end_minutes": 62.401386,
+        "drive_completed": 42,
+        "walk_completed": 24,
+        "drive_mean_wait_minutes": 0.50667,
+        "walk_mean_wait_minutes": 0.56823
+      },
+      {
+        "replication": 30,
+        "end_minutes": 61.251748,
+        "drive_completed": 38,
+        "walk_completed": 23,
+        "drive_mean_wait_minutes": 0.38962,
+        "walk_mean_wait_minutes": 0.54516
+      }
+    ],
+    "checks/FF_Check": [
+      {
+        "replication": 1,
+        "end_minutes": 10.0,
+        "drive_completed": 3,
+        "walk_completed": 3,
+        "drive_mean_wait_minutes": 0.0,
+        "walk_mean_wait_minutes": 0.37801
+      }
+    ],
+    "checks/FF_NoWalk": [
+      {
+        "replication": 1,
+        "end_minutes": 60.290878,
+        "drive_completed": 39,
+        "walk_completed": 0,
+        "drive_mean_wait_minutes": 0.48908,
+        "walk_mean_wait_minutes": null
+      },
+      {
+        "replication": 2,
+        "end_minutes": 60.938926,
+        "drive_completed": 47,
+        "walk_completed": 0,
+        "drive_mean_wait_minutes": 0.59667,
+        "walk_mean_wait_minutes": null
+      },
+      {
+        "replication": 3,
+        "end_minutes": 61.975097,
+        "drive_completed": 44,
+        "walk_completed": 0,
+        "drive_mean_wait_minutes": 0.4126,
+        "walk_mean_wait_minutes": null
+      }
+    ],
+    "checks/FF_NoDrive": [
+      {
+        "replication": 1,
+        "end_minutes": 60.0,
+        "drive_completed": 0,
+        "walk_completed": 18,
+        "drive_mean_wait_minutes": null,
+        "walk_mean_wait_minutes": 1.0097
+      },
+      {
+        "replication": 2,
+        "end_minutes": 66.323042,
+        "drive_completed": 0,
+        "walk_completed": 21,
+        "drive_mean_wait_minutes": null,
+        "walk_mean_wait_minutes": 0.86696
+      },
+      {
+        "replication": 3,
+        "end_minutes": 61.963773,
+        "drive_completed": 0,
+        "walk_completed": 28,
+        "drive_mean_wait_minutes": null,
+        "walk_mean_wait_minutes": 1.2624
+      }
+    ]
+  }
+}

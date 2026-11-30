@@ -1,0 +1,13 @@
+{
+    "Variant":  "Main",
+    "EndTime":  61.251748387855834,
+    "Counters":  {
+                     "vInSystem":  0,
+                     "vAdmittedWalk":  23,
+                     "vCompletedDT":  38,
+                     "vAdmittedDT":  38,
+                     "vCompletedWalk":  23
+                 },
+    "Replications":  "30",
+    "State":  12
+}

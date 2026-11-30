@@ -1,0 +1,64 @@
+GROUP 191 - COURSE SCOPE AND REPORT GUIDANCE
+
+The operational model uses the Basic Process template: Create, Decide, Assign,
+Process with Seize-Delay-Release, and Dispose, plus the Entity, Attribute,
+Variable and Resource data modules. Animated queues identify the two customer
+channels. These are the Module 5 modeling concepts.
+
+The input discussion applies Module 8 ideas: describe the available data,
+consider an appropriate positive, skewed distribution, estimate parameters,
+and acknowledge the limits of the available observations. The FDOT data are
+grouped counts. Do not describe them as raw customer timestamps or claim that
+an Input Analyzer raw-data fit was performed.
+
+The experiment discussion applies Module 10 ideas: independent replications,
+t intervals, matched random inputs and paired intervals for policy differences.
+Each replication contributes one mean outcome. Customers within the same
+replication are not independent statistical replicates. Reusing inputs across
+policies does not mean reusing an identical random sample in every replication.
+
+Keep numerical fitting and automation details in supporting material. In the
+main report, explain what the model does, why each assumption was made, how
+the implementation was checked, and what the policy comparisons establish.
+No detailed kitchen, menu, seating or employee scheduling model is necessary
+to answer the defined staffing question with the available data.
+
+Suggested main-report content:
+1. Problem, system boundary and objective: compare feasible staffing choices
+   using mean queue waiting and resource utilization.
+2. Data and assumptions: source, grouped service plots, input parameter table,
+   arrival assumptions, walk-in service proxies and assumed staff assignments.
+3. Arena model: readable diagram/animation image, two customer paths, shared
+   expediter, physical pickup-window capacity, closing and drain logic.
+4. Verification: deterministic case, isolated customer channels, conservation
+   checks and service/wait/total-time reconciliation. State that these verify
+   implementation; they do not empirically validate the restaurant model.
+5. Experiments: staffing configurations, replication design, waiting and
+   utilization intervals, and paired differences supporting the recommendation.
+6. Robustness: walk-in demand and initial-order stress tests; distinguish the
+   main empty-start outcome from remaining waiting with an initial queue.
+7. Conclusions, limitations, future work and references.
+
+Keep all five staffing policies available in supporting material. A concise
+main table and one waiting-time figure are sufficient; avoid reproducing long
+Arena output tables or screenshots of Python code. Caption each figure and
+label seconds versus minutes explicitly. The physical pickup window is not
+an employee. Expediter utilization is modeled committed time, which can
+include food waiting; it is not measured hands-on labor.
+
+MS2 CHANGE TO EXPLAIN
+MS2 proposed warm-up deletion. The final analysis defines a finite lunch
+arrival window, then drains the restaurant. It retains all modeled orders.
+The initial-order tests examine sensitivity to a nonempty start instead of
+claiming that empty noon conditions were observed. This is a change of study
+design, not an assertion that warm-up is never useful. A measured noon state
+or a pre-lunch operating model would strengthen future work.
+
+SUBMISSION ASSEMBLY
+The course requests the final PDF separately from a ZIP of essential model,
+code/data and README files. This folder contains supporting figures and
+analysis notes; it is not itself a completed final-report PDF. Do not submit
+installation files, all generated Arena databases, backup models, debug
+artifacts or version-control history. Keep source and assumption records.
+The rubric's remaining title, names, abstract, references and disclosure
+requirements still apply. Existing project disclosure notes are preserved.

@@ -1,0 +1,185 @@
+GROUP 191 - STAFFING EXPERIMENT FINDINGS
+
+All results below come from actual Arena runs of copies of FF_V2.doe.
+They are conditional simulation findings, not measured restaurant effects.
+
+MAIN COMPARISON: 500 replications per staffing policy
+Staffing order is DT order takers / DT cashier / counter cashiers / shared expediters.
+The physical pickup window stays at one and is not counted as an employee.
+
+S0: Baseline; 5 employees; 2/1/1/1
+S1: Extra counter cashier; 6 employees; 2/1/2/1
+S2: Extra shared expediter; 6 employees; 2/1/1/2
+S3: Extra counter cashier and expediter; 7 employees; 2/1/2/2
+S4: Reallocate one order taker to counter; 5 employees; 1/1/2/1
+
+CUSTOMER QUEUE WAIT: mean [pointwise 95% CI], seconds
+Policy  Drive-thru                   Walk-in                      Expected-mix weighted
+S0      30.0 [28.5, 31.5]            88.9 [83.0, 94.8]            50.7 [48.4, 53.1]
+S1      30.7 [29.1, 32.2]            22.0 [20.6, 23.5]            27.6 [26.3, 28.9]
+S2      25.4 [24.1, 26.7]            75.8 [70.0, 81.5]            43.1 [40.9, 45.3]
+S3      25.5 [24.2, 26.8]            6.4 [5.8, 7.1]               18.8 [17.9, 19.6]
+S4      104.9 [98.5, 111.3]          20.3 [19.0, 21.7]            75.1 [70.9, 79.4]
+
+BASELINE WAIT BY STAGE: mean [pointwise 95% CI], seconds
+  DT Order: 6.1 [5.6, 6.6]
+  DT Pay: 13.6 [12.8, 14.5]
+  DT Pickup: 10.2 [9.4, 11.0]
+  Walk Order And Pay: 75.7 [69.9, 81.4]
+  Walk Food Handoff: 13.2 [12.1, 14.4]
+
+SERVER POOL UTILIZATION: mean [pointwise 95% CI], percent
+Average occupied time per available unit, over the full replication including drain.
+
+DT Order Takers
+  S0: 34.2 [33.6, 34.7]%
+  S1: 34.5 [34.0, 35.1]%
+  S2: 34.2 [33.6, 34.8]%
+  S3: 34.5 [34.0, 35.1]%
+  S4: 67.6 [66.6, 68.6]%
+
+DT Cashier
+  S0: 37.4 [36.7, 38.0]%
+  S1: 37.7 [37.1, 38.4]%
+  S2: 37.4 [36.7, 38.1]%
+  S3: 37.8 [37.1, 38.4]%
+  S4: 37.0 [36.4, 37.6]%
+
+Counter Cashier
+  S0: 57.4 [56.3, 58.6]%
+  S1: 29.1 [28.5, 29.7]%
+  S2: 57.5 [56.4, 58.6]%
+  S3: 29.1 [28.5, 29.7]%
+  S4: 28.5 [28.0, 29.1]%
+
+Shared Expediter
+  S0: 39.5 [38.9, 40.0]%
+  S1: 39.9 [39.3, 40.5]%
+  S2: 19.7 [19.5, 20.0]%
+  S3: 20.0 [19.7, 20.3]%
+  S4: 39.1 [38.5, 39.7]%
+
+DT Pickup Window (physical facility, not an employee)
+  S0: 25.5 [25.0, 25.9]%
+  S1: 25.7 [25.3, 26.2]%
+  S2: 25.5 [25.0, 26.0]%
+  S3: 25.7 [25.3, 26.2]%
+  S4: 25.2 [24.8, 25.6]%
+
+PAIRED DIFFERENCES VERSUS BASELINE
+Values are alternative minus baseline, seconds; negative means less waiting.
+Intervals below have Bonferroni simultaneous 95% coverage for all 30
+main comparisons (10 policy pairs x 3 waiting outcomes).
+
+S1: Extra counter cashier
+  Drive-thru: 0.6 [0.2, 1.1]
+  Walk-in: -66.8 [-75.3, -58.4]
+  Expected-mix weighted: -23.1 [-26.0, -20.2]
+S2: Extra shared expediter
+  Drive-thru: -4.6 [-5.6, -3.7]
+  Walk-in: -13.1 [-15.0, -11.3]
+  Expected-mix weighted: -7.6 [-8.7, -6.5]
+S3: Extra counter cashier and expediter
+  Drive-thru: -4.6 [-5.4, -3.7]
+  Walk-in: -82.4 [-91.1, -73.8]
+  Expected-mix weighted: -32.0 [-35.2, -28.7]
+S4: Reallocate one order taker to counter
+  Drive-thru: 74.9 [66.0, 83.8]
+  Walk-in: -68.5 [-76.9, -60.2]
+  Expected-mix weighted: 24.4 [17.8, 31.0]
+
+INTERPRETATION FOR THE FINAL REPORT
+If one additional employee and a second counter position are available, the
+counter-cashier addition gives the larger waiting reduction of the two tested
+one-person additions under baseline assumptions.
+The expediter-only policy has 15.5 seconds more weighted
+waiting than the counter-only addition (simultaneous 95% interval 12.4 to 18.6 seconds).
+Adding one counter cashier changes walk-in mean waiting by -66.8 seconds (simultaneous 95% interval -75.3 to -58.4).
+The corresponding drive-thru change is 0.6 seconds (0.2 to 1.1).
+The fixed-demand-mix weighted change is -23.1 seconds (-26.0 to -20.2).
+Reallocating an order taker to the counter at unchanged headcount changes weighted waiting by 24.4 seconds (17.8 to 31.0).
+Adding an expediter on top of the extra counter cashier changes weighted waiting by -8.9 seconds (-10.1 to -7.7).
+Do not infer economic optimality without labor costs and a value for customer time.
+All scenarios drain admitted demand, so eventual completion counts are matched.
+These runs do not establish a revenue gain or a higher total number served.
+Different handoff timing can affect drive-thru waiting even when customer counts
+and realized service workloads are matched; faster counter service does not
+guarantee that every other queue improves.
+
+WALK-IN DEMAND SENSITIVITY: 200 replications per policy per group
+DT demand stays 42.768/hour. Walk demand is 11.616/hour or 34.848/hour.
+Weighted waits use each demand group's own expected channel proportions.
+
+walk_low
+  S0: DT 28.4 [26.0, 30.9]; walk 33.4 [29.7, 37.1]; weighted 29.5 [27.3, 31.7] seconds
+  S1: DT 28.5 [26.0, 31.0]; walk 13.1 [11.3, 14.9]; weighted 25.2 [23.1, 27.3] seconds
+  S4: DT 100.0 [90.7, 109.3]; walk 11.2 [9.7, 12.6]; weighted 81.0 [73.7, 88.4] seconds
+  Weighted difference S1 minus S0: -4.3 [-5.2, -3.4] seconds (separate 9-comparison simultaneous family).
+  Weighted difference S4 minus S0: 51.5 [42.7, 60.4] seconds (separate 9-comparison simultaneous family).
+
+walk_high
+  S0: DT 33.1 [30.3, 35.8]; walk 228.8 [205.3, 252.3]; weighted 121.0 [110.1, 131.8] seconds
+  S1: DT 34.9 [32.0, 37.7]; walk 34.0 [30.8, 37.3]; weighted 34.5 [31.8, 37.2] seconds
+  S4: DT 106.2 [96.7, 115.6]; walk 31.8 [28.9, 34.6]; weighted 72.8 [67.1, 78.4] seconds
+  Weighted difference S1 minus S0: -86.5 [-100.3, -72.6] seconds (separate 9-comparison simultaneous family).
+  Weighted difference S4 minus S0: -48.2 [-63.5, -32.9] seconds (separate 9-comparison simultaneous family).
+
+SENSITIVITY INTERPRETATION
+The same-headcount reallocation conclusion reverses between low and high
+assumed walk-in demand: it increases weighted waiting in the low-demand
+case but decreases it in the high-demand case. It still trades drive-thru
+waiting against walk-in waiting. Validate the channel mix before treating
+that reallocation as a general operational recommendation.
+Counter addition, walk_low: weighted waiting reduction remains supported by the within-group simultaneous interval.
+Counter addition, walk_high: weighted waiting reduction remains supported by the within-group simultaneous interval.
+
+STATISTICAL METHOD
+Each replication admits orders for 60 minutes from an empty initial system and
+then drains all admitted orders. No warm-up observations are removed.
+One channel mean wait and one time-average utilization per role are taken
+from each replication. Customers within an hour are not treated as independent.
+Marginal CI: sample mean +/- t_(1-alpha/2,n-1) * sample SD / sqrt(n).
+Paired CI: apply the same formula to per-replication second-minus-first differences.
+Main comparison family: 30 intervals, each computed with alpha=0.05/30.
+Sensitivity groups each have a separate family of 9 comparisons.
+All are approximate t intervals for mean replication outcomes. They are not
+prediction intervals covering 95% of individual customer waits.
+Expected-mix wait is a fixed-rate weighted average of the two channel means
+within each replication, then averaged across replications. It is not a
+pooled-customer estimator or an unweighted average of the two channels.
+Inputs use dedicated streams, and all service durations are sampled at admission.
+Corresponding policies have matching arrival counts and service workload means
+in every replication. Streams advance between replications; scenarios restart
+from the same documented initial seeds. Pilot runs are excluded from final CIs.
+t quantiles were calculated by numerical inversion of the Student t CDF and
+checked against known 1- and 29-degree-of-freedom reference quantiles.
+
+ASSUMPTIONS AND LIMITS
+The source is FDOT 2024 Appendix B site 15 (Palm Bay), not a proven alias for
+the earlier summary-table site. See ../v2/README_V2.txt and service_inputs.json.
+Walk-in rate, service proxies and staffing assignments remain assumptions.
+Adding a counter cashier assumes another usable counter position. An extra
+expediter does not create an extra pickup window.
+Expediter occupancy can include waiting for food and is not observed active labor.
+All utilization denominators include the drain period; they are not restricted
+to the 60-minute arrival window. Policies can have different drain durations.
+Thus an unchanged role can show a slightly higher utilization when another
+staffing change shortens the drain; that does not imply a larger service workload.
+The model has no detailed kitchen, lane blocking, abandonment or initial lunch queue.
+Confidence intervals describe simulation uncertainty conditional on these inputs.
+They exclude input-fit and structural uncertainty. The demand sensitivity does
+not resolve all uncertainty in walk-in service or staffing assumptions.
+
+FILES AND REPRODUCTION
+experiment_plan.json: policies, seeds, metrics, comparison families and assumptions.
+staffing_results.json: all replication metrics, marginal CIs and paired comparisons.
+main/S0.doe through main/S4.doe: saved native Arena policy models.
+walk_low/ and walk_high/: saved demand-sensitivity models and native reports.
+Every .out file is actual Arena output. The analysis validates conservation,
+tally counts, no unfinished orders, and matched service/arrival inputs.
+scripts/staffing_experiments.ps1 runs Arena; scripts/analyze_staffing.py computes
+the intervals; scripts/export_staffing_findings.py creates these notes and figures.
+Course connection: supplied Module 10 transcript covers independent replications,
+paired confidence intervals and common random numbers.
+Disclose the assistance used for experiment design, automation and analysis
+in accordance with the project's generative-AI citation requirement.

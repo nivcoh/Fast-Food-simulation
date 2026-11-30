@@ -1,0 +1,38 @@
+{
+    "BaseTimeUnits":  2,
+    "AnimatedQueues":  5,
+    "Replications":  "30",
+    "Resources":  {
+                      "DT Pickup Window":  "1",
+                      "DT Cashier":  "1",
+                      "Shared Expediter":  "1",
+                      "Counter Cashier":  "1",
+                      "DT Order Takers":  "2"
+                  },
+    "Filename":  "FF_V2.doe",
+    "Processes":  {
+                      "DT Pickup":  "LOGN(vpickupMean,vpickupSD)",
+                      "Walk Food Handoff":  "vWalkHandoffScale*LOGN(vpickupMean,vpickupSD)",
+                      "Walk Order And Pay":  "vWalkCounterScale*(LOGN(vorderMean,vorderSD)+LOGN(vpaymentMean,vpaymentSD))",
+                      "DT Order":  "LOGN(vorderMean,vorderSD)",
+                      "DT Pay":  "LOGN(vpaymentMean,vpaymentSD)"
+                  },
+    "Variables":  {
+                      "vorderMean":  "0.99440659478066862",
+                      "vWalkCounterScale":  "1",
+                      "vInSystem":  "0",
+                      "vorderSD":  "0.65097101146277925",
+                      "vDriveRate":  "42.768",
+                      "vpickupMean":  "0.37801439207698667",
+                      "vpaymentSD":  "0.41452111405532693",
+                      "vCompletedWalk":  "0",
+                      "vCloseMinute":  "60",
+                      "vWalkHandoffScale":  "1",
+                      "vpickupSD":  "0.354243176088978",
+                      "vWalkRate":  "23.232",
+                      "vpaymentMean":  "0.551085546296733",
+                      "vAdmittedWalk":  "0",
+                      "vAdmittedDT":  "0",
+                      "vCompletedDT":  "0"
+                  }
+}

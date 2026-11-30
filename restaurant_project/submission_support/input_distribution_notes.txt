@@ -1,0 +1,30 @@
+INPUT DISTRIBUTIONS - GROUP 191
+
+Source: FDOT 2024, Appendix B site 15, Palm Bay, printed p.64 / PDF p.72.
+Observed data are grouped frequencies, not individual service records.
+Bars show actual counts in 5-second intervals. The fitted line shows
+n times fitted probability in each interval, not density evaluated at its midpoint.
+The overflow bucket is annotated separately; it is not drawn as a 5-second bin.
+
+Ordering: n=80; fitted mean=59.66 s; SD=39.06 s.
+Observed overflow count=0; fitted expected overflow count=0.900.
+Payment: n=81; fitted mean=33.07 s; SD=24.87 s.
+Observed overflow count=1; fitted expected overflow count=0.115.
+Pickup: n=80; fitted mean=22.68 s; SD=21.25 s.
+Observed overflow count=0; fitted expected overflow count=0.076.
+
+Interpretation:
+All three inputs are nonnegative and right-skewed; a lognormal is a plausible
+working family. This comparison is descriptive and does not establish a unique
+distribution or formal goodness of fit. Ordering has a broad spread; payment
+and pickup are concentrated at shorter times with occasional long observations.
+Payment has one observation in the 195-3599.5 second overflow group.
+The fitted model expects substantially fewer than one such observation in this
+sample. Its extreme tail should therefore be treated as uncertain.
+Do not recreate individual records at bin midpoints or claim the exact overflow
+duration is known. The interval-likelihood fit uses the actual grouped counts.
+Arrival counts are available in only four 15-minute groups; the model assumes
+constant-rate independent Poisson streams, rather than claiming an interarrival
+goodness-of-fit test from unavailable timestamps. Walk-in services are proxies.
+
+Reproduce: python scripts/plot_input_distributions.py (matplotlib required).

@@ -365,6 +365,11 @@
       "path": "scripts/validate_restaurant_v2.py",
       "bytes": 5747,
       "sha256": "3454b1061340bb8542918921b63d8aaa11472ee1fd1eb5f38e35e4048b686173"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 87,
+      "sha256": "afecb5a7c94b593bf83b5da297a76f00d5c5381f5cbbea87884ecf8c08c404a3"
     }
   ]
 }

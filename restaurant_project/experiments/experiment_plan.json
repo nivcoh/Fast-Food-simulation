@@ -1,0 +1,218 @@
+{
+  "question": "How do feasible staffing additions and a same-headcount reallocation change mean customer queue waiting and server occupancy?",
+  "model_source": "restaurant_project/v2/FF_V2.doe",
+  "policies": [
+    {
+      "id": "S0",
+      "label": "Baseline",
+      "capacities": {
+        "DT Order Takers": 2,
+        "DT Cashier": 1,
+        "Counter Cashier": 1,
+        "Shared Expediter": 1,
+        "DT Pickup Window": 1
+      },
+      "employees": 5
+    },
+    {
+      "id": "S1",
+      "label": "Extra counter cashier",
+      "capacities": {
+        "DT Order Takers": 2,
+        "DT Cashier": 1,
+        "Counter Cashier": 2,
+        "Shared Expediter": 1,
+        "DT Pickup Window": 1
+      },
+      "employees": 6
+    },
+    {
+      "id": "S2",
+      "label": "Extra shared expediter",
+      "capacities": {
+        "DT Order Takers": 2,
+        "DT Cashier": 1,
+        "Counter Cashier": 1,
+        "Shared Expediter": 2,
+        "DT Pickup Window": 1
+      },
+      "employees": 6
+    },
+    {
+      "id": "S3",
+      "label": "Extra counter cashier and expediter",
+      "capacities": {
+        "DT Order Takers": 2,
+        "DT Cashier": 1,
+        "Counter Cashier": 2,
+        "Shared Expediter": 2,
+        "DT Pickup Window": 1
+      },
+      "employees": 7
+    },
+    {
+      "id": "S4",
+      "label": "Reallocate one order taker to counter",
+      "capacities": {
+        "DT Order Takers": 1,
+        "DT Cashier": 1,
+        "Counter Cashier": 2,
+        "Shared Expediter": 1,
+        "DT Pickup Window": 1
+      },
+      "employees": 5
+    }
+  ],
+  "groups": [
+    {
+      "id": "pilot",
+      "replications": 3,
+      "walk_rate_factor": 1,
+      "policies": [
+        "S0",
+        "S1"
+      ],
+      "weights": {
+        "drive": 0.648,
+        "walk": 0.352
+      }
+    },
+    {
+      "id": "main",
+      "replications": 500,
+      "walk_rate_factor": 1,
+      "policies": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "weights": {
+        "drive": 0.648,
+        "walk": 0.352
+      }
+    },
+    {
+      "id": "walk_low",
+      "replications": 200,
+      "walk_rate_factor": 0.5,
+      "policies": [
+        "S0",
+        "S1",
+        "S4"
+      ],
+      "weights": {
+        "drive": 0.7864077669902912,
+        "walk": 0.21359223300970873
+      }
+    },
+    {
+      "id": "walk_high",
+      "replications": 200,
+      "walk_rate_factor": 1.5,
+      "policies": [
+        "S0",
+        "S1",
+        "S4"
+      ],
+      "weights": {
+        "drive": 0.5510204081632654,
+        "walk": 0.4489795918367347
+      }
+    },
+    {
+      "id": "initial_small",
+      "replications": 200,
+      "walk_rate_factor": 1,
+      "policies": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "initial_orders": {
+        "drive": 3,
+        "walk": 2
+      },
+      "weights": {
+        "drive": 0.648,
+        "walk": 0.352
+      }
+    },
+    {
+      "id": "initial_large",
+      "replications": 200,
+      "walk_rate_factor": 1,
+      "policies": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "initial_orders": {
+        "drive": 6,
+        "walk": 4
+      },
+      "weights": {
+        "drive": 0.648,
+        "walk": 0.352
+      }
+    }
+  ],
+  "replication_design": "60-minute admissions from empty, drain all admitted customers; utilization over full run including drain; no warm-up deletion.",
+  "initial_condition_tests": "initial_small and initial_large add specified purchasing parties at time zero awaiting first service. Initial plus new orders are measured; pre-zero waiting excluded. These are hypothetical stress tests, not measured noon states. Each initial-condition group is a separate 30-comparison family.",
+  "primary_metrics": [
+    "drive_mean_wait_minutes",
+    "walk_mean_wait_minutes",
+    "mix_weighted_mean_wait_minutes"
+  ],
+  "weights": {
+    "drive": 0.648,
+    "walk": 0.352
+  },
+  "estimands": "Each replication contributes one channel mean wait and one time-average utilization per resource. Overall wait uses fixed assumed channel weights, not pooled customer rows.",
+  "marginal_intervals": "Two-sided 95% Student t intervals across independent replications. Individual customer observations within a replication are not treated as independent.",
+  "comparison_intervals": "Paired Student t intervals across matched replication numbers. For the main group, Bonferroni 95% simultaneous coverage across all 10 policy pairs x 3 waiting metrics = 30 comparisons.",
+  "sensitivity_intervals": "Separate family within each sensitivity group: 3 policy pairs x 3 waiting metrics = 9 comparisons; not jointly adjusted across sensitivity groups.",
+  "crn_design": "Separate streams for each channel arrival process and six channel-specific service inputs. Service samples are assigned on admission before queueing. Post-cutoff unused IAT samples use dummy streams 9/10 to preserve input-stream consumption across policies.",
+  "seed_initialization": "Explicit initial seeds; Seeds Initialize No lets streams advance between replications. Each scenario starts from identical initial seeds. Pairing is checked using counts and realized service totals in every replication.",
+  "initial_seeds": {
+    "1": 104729,
+    "2": 130363,
+    "3": 155921,
+    "4": 181081,
+    "5": 206369,
+    "6": 232003,
+    "7": 257053,
+    "8": 282089,
+    "9": 307243,
+    "10": 332623
+  },
+  "stream_map": {
+    "1": "DT arrivals",
+    "2": "Walk arrivals",
+    "3": "DT order",
+    "4": "DT payment",
+    "5": "DT pickup",
+    "6": "Walk order proxy",
+    "7": "Walk payment proxy",
+    "8": "Walk handoff proxy"
+  },
+  "staffing_feasibility": [
+    "DT order-taker capacities never exceed the two modeled order positions.",
+    "Extra counter staffing assumes a second usable indoor counter position.",
+    "The physical drive-thru pickup window remains capacity one even with an extra expediter.",
+    "A physical window is not counted as an employee.",
+    "Service duration distributions are unchanged by staff additions."
+  ],
+  "limits": [
+    "Walk-in rate/service and staffing are assumptions.",
+    "Handoff occupancy includes possible food waiting, not measured active labor.",
+    "No detailed kitchen, lane blocking, initial lunch congestion or abandonment.",
+    "Monte Carlo intervals exclude uncertainty in estimated inputs and model structure.",
+    "Sensitivity is a limited robustness check, not a probability distribution for uncertain assumptions."
+  ]
+}
